@@ -1,0 +1,78 @@
+Звуки и музыка мини-игры «Ферма: слияние»
+
+Звуки (*.wav)
+  Набор «Interface Sounds» (1.0), автор Kenney (www.kenney.nl)
+  Источник: https://kenney.nl/assets/interface-sounds
+  (файлы взяты из зеркала https://github.com/Calinou/kenney-interface-sounds)
+  Лицензия: CC0 (public domain), указание автора не обязательно — см. LICENSE-kenney.txt.
+
+Запасные звуки для слияния (footstep_grass_*.wav, impact_soft_medium_*.wav)
+  Набор «Impact Sounds», автор Kenney (www.kenney.nl)
+  Источник: https://kenney.nl/assets/impact-sounds
+  (файлы взяты из зеркала https://github.com/Boyquotes/kenney-impact-sounds-for-godot и переведены из OGG в WAV)
+  Лицензия: CC0 — см. LICENSE-kenney-impact.txt.
+
+Прежние звуки монет (handle_coins.wav, handle_coins_2.wav)
+  Набор «RPG Audio», автор Kenney (www.kenney.nl)
+  Источник: https://kenney.nl/assets/rpg-audio
+  (файлы взяты из зеркала https://github.com/Boyquotes/kenney-rpg-audio-for-godot и переведены из OGG в WAV)
+  Лицензия: CC0 — см. LICENSE-kenney-rpg.txt.
+
+Звук столкновения овощей (fruit-impact.wav)
+  «Generic Soft Wood/Floor Hits», автор SirBagel, отрезок 0,129–0,270 с из HQ-превью.
+  Источник: https://freesound.org/people/SirBagel/sounds/732813/
+  Лицензия: CC0.
+
+Звук получения и траты монет (coin-short-1250ms.wav)
+  Микс предоставленных файлов «hjm-coin_clicker_2.wav» и «hjm-coindrop_v1.wav».
+  Между щелчком и падением монет оставлена короткая пауза. Длинный хвост звона подрезан, итоговая длина 1,25 с.
+
+Прежний звук сдачи заказа (clinking-coins.wav)
+  «Clinking coins», Mixkit.
+  Источник: https://mixkit.co/free-sound-effects/coin/
+  Лицензия: Mixkit Sound Effects Free License (https://mixkit.co/license/).
+
+Звук слияния овощей (ferma-vegetable-merge-90ms.wav)
+  Первый эффект из предоставленного файла «Voicy_Pick up items SFX.mp3», отрезок 0–0,09 с с коротким затуханием.
+
+Звук кирки (pickaxe-hit.wav)
+  Отрезок 0,035–0,34 с из предоставленного MP3 «Удар кирки в одиночном режиме удар по гнилой древесине ствол дерева 3..mp3».
+
+Рассыпание камня (stone-crumble.wav)
+  «Gravel stones small avalanche», Mixkit, первые 0,36 с с затуханием.
+  Источник: https://mixkit.co/free-sound-effects/falling/
+  Лицензия: Mixkit Sound Effects Free License (https://mixkit.co/license/).
+
+Сбор урожая серпом (sickle-harvest.wav)
+  Звуковой эффект предоставлен пользователем, автор ZapSplat.
+  Источник: zapsplat_foley_berry_pick_from_bush_or_tree_002_83593.mp3, отрезок 0,04–0,205 с.
+  Лицензия: ZapSplat Standard License (https://www.zapsplat.com/license-type/standard-license/).
+
+Тиканье отсчёта переполнения (overflow-tick-tock-3s.wav)
+  «Slow tick-tock clock timer», Mixkit, первые 3 с.
+  Источник: https://mixkit.co/free-sound-effects/clock/
+  Лицензия: Mixkit Sound Effects Free License (https://mixkit.co/license/).
+
+Появление карточки после ускорения (guitar-notification-alert.wav)
+  «Guitar notification alert», Mixkit, https://mixkit.co/free-sound-effects/notification/
+  Лицензия: Mixkit Sound Effects Free License (https://mixkit.co/license/).
+
+Какой звук где:
+  guitar-notification-alert.wav — появление нового заказа после ускорения за рекламу
+  overflow-tick-tock-3s.wav — тиканье на протяжении отсчёта переполнения
+  sickle-harvest.wav  — сбор урожая серпом перед звоном монет
+  stone-crumble.wav   — россыпь после удара кирки
+  pickaxe-hit.wav     — удар кирки по камню
+  ferma-vegetable-merge-90ms.wav — слияние овощей
+  coin-short-1250ms.wav — получение и трата монет
+  fruit-impact.wav    — удары овощей при падении в корзину
+  impact_soft_medium_*.wav — удары падающих камней и слияние камней
+  footstep_grass_*.wav (первые 0,22 с) + impact_soft_medium_*.wav — запасной звук слияния
+  drop_002.wav         — сейчас не используется (бросок без звука)
+  pluck_001.wav        — сейчас не используется (слияние озвучено звуком, который генерирует audio.js)
+  glass_002.wav        — сейчас не используется
+  maximize_006.wav     — помощник сработал
+  minimize_003.wav     — предмет убран / камни исчезли
+  click_002.wav        — нажатие кнопки
+  error_006.wav        — конец игры
+  confirmation_002.wav — второй шанс / ×2 монеты
